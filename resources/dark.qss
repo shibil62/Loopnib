@@ -1,0 +1,34 @@
+QWidget {background:#202022;color:#e5e5e7;font:12px "Segoe UI", "DejaVu Sans";}
+QMainWindow,QSplitter,QSplitter::handle {background:#0d0d0e}
+QPushButton,QComboBox,QLineEdit,QAbstractSpinBox {background:#303033;border:1px solid #3b3b3e;border-radius:5px;padding:5px 8px;min-height:18px}
+QPushButton#symbol {background:transparent;border:1px solid transparent;padding:5px}
+QPushButton:hover,QPushButton#symbol:hover,QComboBox:hover {background:#464649;border:1px solid #616165}
+QLineEdit:focus,QAbstractSpinBox:focus,QComboBox:focus,QPushButton:focus {border:1px solid #89898d}
+QPushButton:pressed,QPushButton#symbol:pressed {background:#555559}
+QPushButton#cta {background:#f2f2f2;color:#171719;font-weight:bold;padding:5px 15px}
+QPushButton#cta:hover {background:white}
+QPushButton:disabled {color:#888}
+QLabel#brand {font-size:19px;color:#f5f2e9;font-weight:600;letter-spacing:-1px}
+QLabel#muted,QStatusBar {color:#adadb2}
+QLabel#panel,QLabel#section {color:#efeff1;font-size:11px;font-weight:bold;letter-spacing:1px;border-bottom:1px solid #39393c;padding:7px 0}
+QScrollArea,QAbstractScrollArea {border:0}
+QScrollBar {background:#1a1a1c;height:12px;width:12px}
+QScrollBar::handle {background:#505054;min-height:24px;min-width:24px;border-radius:5px}
+QScrollBar::add-line,QScrollBar::sub-line {height:0;width:0}
+QProgressBar::chunk {background:#737376}
+QToolTip {color:white;background:#363638;padding:4px;border:1px solid #505053}
+QComboBox QAbstractItemView {selection-background-color:#55555a;selection-color:white;padding:4px}
+QAbstractSpinBox {padding-right:19px}
+QAbstractSpinBox::up-button,QAbstractSpinBox::down-button {border:none;width:19px;subcontrol-origin:border;background:transparent}
+QAbstractSpinBox::up-button {subcontrol-position:top right}
+QAbstractSpinBox::down-button {subcontrol-position:bottom right}
+QAbstractSpinBox::up-arrow {image:url("__ASSETS__/up.svg");width:9px;height:7px}
+QAbstractSpinBox::down-arrow,QComboBox::down-arrow {image:url("__ASSETS__/down.svg");width:9px;height:7px}
+QComboBox::drop-down {width:19px;border:0}
+QComboBox {padding-right:20px}
+
+QMenu {background:#252528;border:1px solid #505055;padding:4px;menu-scrollable:1}
+QMenu::item {background:transparent;color:#ededf0;padding:5px 16px 5px 12px;border-radius:4px}
+QMenu::item:selected:enabled {background:#505056;color:#ffffff}
+QMenu::item:disabled {color:#939398;background:transparent}
+QMenu::separator {height:1px;background:#414145;margin:4px 8px}
