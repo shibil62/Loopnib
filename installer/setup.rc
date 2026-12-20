@@ -1,0 +1,34 @@
+1 ICON "../launcher/Loopnib.ico"
+1 VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS 0x40004
+ FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+    VALUE "FileDescription", "Loopnib Setup"
+    VALUE "ProductName", "Loopnib"
+    VALUE "FileVersion", "1.0.0"
+    VALUE "ProductVersion", "1.0.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END
+200 RCDATA "app.zip"
+201 DIALOGEX 0,0,265,84
+STYLE 0x80C008C0
+CAPTION "Loopnib Setup"
+FONT 10,"Segoe UI"
+BEGIN
+ ICON 1,100,10,10,24,24
+ LTEXT "Installing Loopnib",102,45,10,200,14
+ LTEXT "Downloading and checking media tools. This can take a few minutes.",103,45,26,207,28
+ CONTROL "",101,"msctls_progress32",0x50000008,12,62,241,8
+END
+1 24 "setup.manifest"
