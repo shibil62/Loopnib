@@ -46,7 +46,8 @@ class Desktop(unittest.TestCase):
         self.errors = []
         sys.excepthook = lambda kind, e, tb: self.errors.append(e)
         self.tmp = tempfile.TemporaryDirectory()
-        self.folder = Path(self.tmp.name)
+        # Windows TEMP can use a short alias. Match the resolved paths used by media.inspect.
+        self.folder = Path(self.tmp.name).resolve()
         self.old = main.RECOVERY
         main.RECOVERY = self.folder / "recovery.mforge"
         self.w = main.Editor(project(320, 180, 24, 60))
