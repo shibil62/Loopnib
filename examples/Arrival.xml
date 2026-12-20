@@ -1,0 +1,16 @@
+<scene width="640" height="360" fps="30" totalTime="2000" bgcolor="#17181c">
+  <shape label="Orbit" s="circle" endTime="2000">
+    <property name="size" value="56,56"/>
+    <fillColor value="#a8cbd7"/>
+    <transform><location>
+      <kf t="0" v="90,180" e="cubicBezier 0.2 0.9 0.35 1"/>
+      <kf t="1" v="530,180"/>
+    </location></transform>
+    <effect id="gaussian"><property name="radius"><kf t="0" v="10"/><kf t="1" v="1"/></property></effect>
+  </shape>
+  <text label="Title" size="38" endTime="2000">
+    <content>Arrival</content><fillColor value="#ffffff"/>
+    <transform><location value="320,180"/></transform>
+    <effect id="TextProgress"><property name="progress"><kf t="0" v="0"/><kf t="0.5" v="1"/></property></effect>
+  </text>
+</scene>
