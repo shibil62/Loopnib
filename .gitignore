@@ -1,0 +1,17 @@
+.runtime/
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+/Loopnib.exe
+/LoopnibSetup.exe
+/installer/app.zip
+/installer/*.obj
+/launcher/*.obj
+*.log
+*.pfx
+*.p12
+*.apk
+*.xapk
+.env
+/LoopnibSetup.msi
